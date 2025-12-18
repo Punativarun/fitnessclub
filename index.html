@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VIT Chennai Fitness Club - Members &amp; Info</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700;900&amp;family=Spline+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#f9f506",
+              "background-light": "#fcfcf8",
+              "background-dark": "#1a1a1a",
+              "text-main": "#1c1c0d",
+              "text-muted": "#9e9d47",
+            },
+            fontFamily: {
+              "display": ["Spline Sans", "sans-serif"],
+              "body": ["Noto Sans", "sans-serif"],
+            },
+            borderRadius: {
+              "DEFAULT": "1rem", 
+              "lg": "1.5rem", 
+              "xl": "2rem", 
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-main dark:text-gray-100 font-display transition-colors duration-200">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 w-full border-b border-gray-200 dark:border-gray-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+<div class="flex items-center gap-3">
+<div class="flex size-8 items-center justify-center rounded-full bg-primary text-black">
+<span class="material-symbols-outlined text-[20px]">fitness_center</span>
+</div>
+<h1 class="text-lg font-bold tracking-tight text-text-main dark:text-white">VITC Fitness</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Members</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">About</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+    <a href="admin.html">
+<button class="hidden sm:flex h-9 items-center justify-center rounded-full bg-primary px-4 text-sm font-bold text-black transition-transform hover:scale-105">
+                        Admin
+                    </button> </a>
+<!-- Mobile Menu Button -->
+<button class="md:hidden p-2 text-text-main dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<!-- Hero Section -->
+<section class="relative mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+<div class="relative overflow-hidden rounded-xl bg-gray-900 min-h-[400px] md:min-h-[500px] flex items-center justify-center text-center p-8 sm:p-12">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0">
+<img class="h-full w-full object-cover opacity-60" data-alt="Dark moody gym interior with weights and equipment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZIYR4gy99PbPuvGBVIKf1nR_57K4bDSq614t8_S2Mq3ouDKXa4qatDxtrTlaM6dR2hfSJzFJSbDsSIuZ-uDuBKgX5u414LOfMGjacMDjfW6voEFIMrthI8UbT2bHX6rJbo2FSVnKOOTzXZE1R3UmK-Q20ypGcz8dc8jx_ekSHwUIF_GUEMp0JM87TEVtjYc4_WoHFkwTvPH7t264DAilk5ULvEsnSVJbo_P0JvprEPDN_O6rfmuVFHsbXntpN1nsJix7O5B3R4kw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+</div>
+<div class="relative z-10 flex max-w-2xl flex-col items-center gap-6">
+<h2 class="font-display text-4xl font-black uppercase leading-tight tracking-tight text-white sm:text-5xl md:text-6xl">
+                            Push Your <span class="text-primary">Limits</span>
+</h2>
+<p class="text-base font-normal text-gray-200 sm:text-lg">
+                            Join the premier fitness community at VIT Chennai. State-of-the-art equipment, expert training, and a supportive environment.
+                        </p>
+<div class="flex flex-wrap justify-center gap-4">
+<button class="h-12 rounded-full bg-primary px-8 text-base font-bold text-black transition-transform hover:scale-105 hover:shadow-[0_0_20px_rgba(249,245,6,0.4)]">
+                                View Schedule
+                            </button>
+
+<a href="student.html">                           <button class="h-12 rounded-full border-2 border-white/20 bg-white/10 px-8 text-base font-bold text-white backdrop-blur-sm transition-colors hover:bg-white/20">
+                                Login
+                            </button></a>
+</div>
+</div>
+</div>
+</section>
+<!-- Club Info Section -->
+<section class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+<div class="mb-10 flex flex-col gap-2">
+<h3 class="text-2xl font-bold tracking-tight text-text-main dark:text-white md:text-3xl">Why Train With Us?</h3>
+<p class="max-w-2xl text-text-muted dark:text-gray-400">Everything you need to achieve your fitness goals right on campus.</p>
+</div>
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+<!-- Feature 1 -->
+<div class="group flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 transition-all hover:border-primary/50">
+<div class="flex size-12 items-center justify-center rounded-full bg-primary/10 text-primary group-hover:bg-primary group-hover:text-black transition-colors">
+<span class="material-symbols-outlined">fitness_center</span>
+</div>
+<div>
+<h4 class="text-lg font-bold text-text-main dark:text-white">World Class Facilities</h4>
+<p class="mt-2 text-sm text-text-muted dark:text-gray-400">Access to premium cardio machines, free weights, olympic lifting platforms, and a dedicated yoga studio.</p>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="group flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 transition-all hover:border-primary/50">
+<div class="flex size-12 items-center justify-center rounded-full bg-primary/10 text-primary group-hover:bg-primary group-hover:text-black transition-colors">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<div>
+<h4 class="text-lg font-bold text-text-main dark:text-white">Flexible Timings</h4>
+<p class="mt-2 text-sm text-text-muted dark:text-gray-400">Open Mon-Sat from 6 AM to 9 PM to fit your academic schedule. Early morning and late evening slots available.</p>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="group flex flex-col gap-4 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 transition-all hover:border-primary/50">
+<div class="flex size-12 items-center justify-center rounded-full bg-primary/10 text-primary group-hover:bg-primary group-hover:text-black transition-colors">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<div>
+<h4 class="text-lg font-bold text-text-main dark:text-white">Expert Guidance</h4>
+<p class="mt-2 text-sm text-text-muted dark:text-gray-400">Certified student trainers and faculty advisors available to guide your workout plans and ensure safety.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Members Section -->
+<section class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+<div class="flex flex-col gap-2">
+<h3 class="text-2xl font-bold tracking-tight text-text-main dark:text-white md:text-3xl">Meet Our Members</h3>
+<p class="text-text-muted dark:text-gray-400">The dedicated community that makes our club stronger.</p>
+</div>
+<!-- Search/Filter -->
+<div class="flex items-center gap-2 overflow-x-auto pb-2 md:pb-0 no-scrollbar">
+<button class="whitespace-nowrap rounded-full bg-primary px-5 py-2 text-sm font-bold text-black">
+                            All Members
+                        </button>
+<button class="whitespace-nowrap rounded-full border border-gray-200 dark:border-gray-700 px-5 py-2 text-sm font-medium text-text-main dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">
+                            Trainers
+                        </button>
+<button class="whitespace-nowrap rounded-full border border-gray-200 dark:border-gray-700 px-5 py-2 text-sm font-medium text-text-main dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">
+                            Powerlifters
+                        </button>
+<button class="whitespace-nowrap rounded-full border border-gray-200 dark:border-gray-700 px-5 py-2 text-sm font-medium text-text-main dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800">
+                            Cardio
+                        </button>
+</div>
+</div>
+<!-- Members Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+<!-- Member Card 1 -->
+<div class="group relative flex flex-col gap-3 rounded-2xl bg-white dark:bg-gray-900 p-3 shadow-sm transition-all hover:shadow-md border border-gray-100 dark:border-gray-800">
+<div class="aspect-[4/5] w-full overflow-hidden rounded-xl bg-gray-200">
+<img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Athletic man in gym clothes looking confident" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMVVpck2024KlhWQKvav2svIQ4uSJ2OvArzF1klDIBChhMoadoNUlL9Z_xAHJlYKMiR3O9g0MWo2OXsMteUefrTHuA6QWasDPonB8ghaLxBh-X492lwS8iiXmUXuMCvwcCfSlPZySSoBzWLmRTXRJHpN03o0b9-ydzH88ihrCo2sd0TvgAKvH_lmr3J5kZ-Pzsf-SL6ySjo1-4P6VhgS32aDKYc-C8uSSgXoOPNzMRaOxqaBnJfvm73P3zYNBgwTwuKNU8jPwRZXU"/>
+</div>
+<div class="px-2 pb-2">
+<div class="mb-1 flex items-center justify-between">
+<h4 class="font-bold text-text-main dark:text-white">Arjun K.</h4>
+<span class="rounded bg-primary/20 px-2 py-0.5 text-xs font-bold text-black dark:text-primary">Trainer</span>
+</div>
+<p class="text-sm text-text-muted dark:text-gray-400">CSE '24 • Powerlifting</p>
+</div>
+</div>
+<!-- Member Card 2 -->
+<div class="group relative flex flex-col gap-3 rounded-2xl bg-white dark:bg-gray-900 p-3 shadow-sm transition-all hover:shadow-md border border-gray-100 dark:border-gray-800">
+<div class="aspect-[4/5] w-full overflow-hidden rounded-xl bg-gray-200">
+<img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Portrait of a fit woman smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyTkFebjZHpc-rL4MFaspdQ0PTmkgc34AcYQzfEFWqZFs3AmKZLkdYireVnRGAD7zD5SapfbHlqlNdUhDkKW5oA0P8qytwjNWaHrHf45l5ZHV-yZ6yjKGBawjU63KVzl3-9fErxX8NF0_kCJU5emtvX1WBWhhqNhGw5odVtAwJ92eKAVIx5I3kVn_VKnSZVm3PdipgTsEfHsR5WsHfn0rVHGEawTyYKzUNCjnx7c6tEBEOnCOuCDy6D93rC0e-f_KVC8h7-ec5QU0"/>
+</div>
+<div class="px-2 pb-2">
+<div class="mb-1 flex items-center justify-between">
+<h4 class="font-bold text-text-main dark:text-white">Sneha R.</h4>
+<span class="rounded bg-gray-100 dark:bg-gray-800 px-2 py-0.5 text-xs font-bold text-gray-600 dark:text-gray-400">Member</span>
+</div>
+<p class="text-sm text-text-muted dark:text-gray-400">ECE '25 • CrossFit</p>
+</div>
+</div>
+<!-- Member Card 3 -->
+<div class="group relative flex flex-col gap-3 rounded-2xl bg-white dark:bg-gray-900 p-3 shadow-sm transition-all hover:shadow-md border border-gray-100 dark:border-gray-800">
+<div class="aspect-[4/5] w-full overflow-hidden rounded-xl bg-gray-200">
+<img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Portrait of a young man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYDk2BMRIj2ZzZRCs1uMboWAwB4HyDeeIrAIU_IFKYMxraoJ9q9DBWq3ZyZahLCukyFd7HH7M50ybAe1QKnuembxeKEGbWDhyMxS_1k2aNSTjWgEPkKljYtPzf8n6hCMLxHCj9_fNvsiZMQxrfKxEUt-OtKjZwq19OGtNi011qv6LZl0udQP_xE6eWoD4IlgqItbEngXG1iW9STd49SPIRH5NLQ12-rUFIEgqd9FpWu9Cj1XgcahyeuTFkerBK-9UvlXuOvLJ1_Oc"/>
+</div>
+<div class="px-2 pb-2">
+<div class="mb-1 flex items-center justify-between">
+<h4 class="font-bold text-text-main dark:text-white">Rahul M.</h4>
+<span class="rounded bg-gray-100 dark:bg-gray-800 px-2 py-0.5 text-xs font-bold text-gray-600 dark:text-gray-400">Member</span>
+</div>
+<p class="text-sm text-text-muted dark:text-gray-400">MECH '23 • Bodybuilding</p>
+</div>
+</div>
+<!-- Member Card 4 -->
+<div class="group relative flex flex-col gap-3 rounded-2xl bg-white dark:bg-gray-900 p-3 shadow-sm transition-all hover:shadow-md border border-gray-100 dark:border-gray-800">
+<div class="aspect-[4/5] w-full overflow-hidden rounded-xl bg-gray-200">
+<img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Portrait of a woman looking focused" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMMhM2hkxzS0YpAOu1xDh4xxU3hpkmcnbfx3Zz_bL90uWdfcmPFupqkzfmpzxRUbNtCXw6gZDDtwUvcbIO0HqPx-6q2ic1QZl4jieLPXSHj1XltLQftdlPcV2h2sahrufLftxnjxPz7gsV_uLud-za2WMOkl8pdsPSY9gkYYxhKa5Nc47ZMnFf5op-4G45T6Rcj51LYiVwaAvs2a988xOjejryP12RoKjeLweBB5PIHBS_B8svAihRUO32Uo8tErBHN8mDW0FALNA"/>
+</div>
+<div class="px-2 pb-2">
+<div class="mb-1 flex items-center justify-between">
+<h4 class="font-bold text-text-main dark:text-white">Priya S.</h4>
+<span class="rounded bg-primary/20 px-2 py-0.5 text-xs font-bold text-black dark:text-primary">Yoga Lead</span>
+</div>
+<p class="text-sm text-text-muted dark:text-gray-400">IT '24 • Yoga &amp; Pilates</p>
+</div>
+</div>
+<!-- Member Card 5 -->
+<div class="group relative flex flex-col gap-3 rounded-2xl bg-white dark:bg-gray-900 p-3 shadow-sm transition-all hover:shadow-md border border-gray-100 dark:border-gray-800">
+<div class="aspect-[4/5] w-full overflow-hidden rounded-xl bg-gray-200">
+<img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Man in business casual attire smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxji-fkgYyeKuaab6kiaxYeVRunvzmCoeB_Cigxun-DF0cceS12KuYwzY9obWIiGQfEO48PgF7k0EXja8cR7VupOH0rRfjGo_O9IN-x3L-IE-qsPRjexUF0wrqzefQKI-VN1hS5I566m_UOPQrllEn_zgakJvCHkaSjytuita9zW_a4D83vSwSom9dKvrA73a_THLgCQ2mEPyeoW7lBJmUstMjXKmJm9snUjYE4qTYLiC4PQ6rIHXrJTo1HjRw7wEMtPZzvxM1Ros"/>
+</div>
+<div class="px-2 pb-2">
+<div class="mb-1 flex items-center justify-between">
+<h4 class="font-bold text-text-main dark:text-white">Dr. Ashok</h4>
+<span class="rounded bg-gray-100 dark:bg-gray-800 px-2 py-0.5 text-xs font-bold text-gray-600 dark:text-gray-400">Faculty</span>
+</div>
+<p class="text-sm text-text-muted dark:text-gray-400">Dean of Sports • Advisor</p>
+</div>
+</div>
+<!-- Member Card 6 -->
+<div class="group relative flex flex-col gap-3 rounded-2xl bg-white dark:bg-gray-900 p-3 shadow-sm transition-all hover:shadow-md border border-gray-100 dark:border-gray-800">
+<div class="aspect-[4/5] w-full overflow-hidden rounded-xl bg-gray-200">
+<img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Woman in gym wear doing stretches" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAv9fftS-O83zqApPmW9SoHyar2GPgdq6OYVhCqfO1oDmzPu9h5aCu7P81GIcv93kYNYBYIZNahPCnsVRKXiR9V7WhwQrm03u1-8-kUydtZSSiq0i3e0yAmgST6WC5GKGB3943w6uGyRUwi8p7tC7eClZW7120F37_vS-HQvYy_snERzJZURoZIqPg-_5v491QJruAZ4jwCSFuW2zaoGunz--SSA8PFr6SPbcLZphNph6CV3ksilr7rpR50rpkT7cQO07jtfvHig3U"/>
+</div>
+<div class="px-2 pb-2">
+<div class="mb-1 flex items-center justify-between">
+<h4 class="font-bold text-text-main dark:text-white">Kavya L.</h4>
+<span class="rounded bg-gray-100 dark:bg-gray-800 px-2 py-0.5 text-xs font-bold text-gray-600 dark:text-gray-400">Member</span>
+</div>
+<p class="text-sm text-text-muted dark:text-gray-400">EEE '26 • Calisthenics</p>
+</div>
+</div>
+</div>
+<div class="mt-10 flex justify-center">
+<button class="flex items-center gap-2 text-sm font-bold text-text-main dark:text-white hover:text-primary transition-colors">
+                        Show More Members
+                        <span class="material-symbols-outlined text-[18px]">expand_more</span>
+</button>
+</div>
+</section>
+</main>
+<footer class="mt-auto border-t border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 py-12">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col items-center justify-between gap-6 sm:flex-row">
+<div class="flex items-center gap-3">
+<div class="flex size-8 items-center justify-center rounded-full bg-primary text-black">
+<span class="material-symbols-outlined text-[20px]">fitness_center</span>
+</div>
+<span class="text-lg font-bold text-text-main dark:text-white">VIT Chennai Fitness</span>
+</div>
+<div class="flex items-center gap-6">
+<a class="text-text-muted hover:text-primary dark:text-gray-400 dark:hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="text-text-muted hover:text-primary dark:text-gray-400 dark:hover:text-primary transition-colors" href="#">Twitter</a>
+<a class="text-text-muted hover:text-primary dark:text-gray-400 dark:hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+</div>
+<div class="mt-8 text-center text-sm text-gray-400 dark:text-gray-600">
+                    © 2024 VIT Chennai. All rights reserved. Located at Main Sports Complex.
+                </div>
+</div>
+</footer>
+</div>
+</body></html>
